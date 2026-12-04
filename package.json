@@ -1,0 +1,24 @@
+{
+  "name": "kyles-realtor-pulse-checker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/sites-dev.mjs",
+    "build": "next build",
+    "start": "next start",
+    "preinstall": "tar -xzf pulse-source.tgz"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.8.0",
+    "@vercel/functions": "^3.11.1",
+    "@vercel/schedules": "^0.0.3",
+    "ai": "^6.0.299",
+    "html-to-text": "^9.0.5",
+    "lucide-react": "^0.468.0",
+    "luxon": "^3.7.2",
+    "next": "16.3.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "zod": "^4.6.5"
+  }
+}

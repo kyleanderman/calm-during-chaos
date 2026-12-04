@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "kyles-pulse-refresh": {
+      "schedule": "0 8,14 * * *",
+      "timezone": "America/Chicago",
+      "path": "/api/scheduled-refresh"
+    }
+  }
+}
